@@ -9,19 +9,10 @@
 <h2 align="center">Tech Stack</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-0a0a0a?style=for-the-badge&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-0a0a0a?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0a0a0a?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=js,python,java,dart,flutter&theme=dark" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-0a0a0a?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-0a0a0a?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-0a0a0a?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-0a0a0a?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android_Studio-0a0a0a?style=for-the-badge&logo=androidstudio&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=html,css,git,github,vscode,androidstudio&theme=dark" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/NLP-0a0a0a?style=for-the-badge&logo=openai&logoColor=dc2626" />
